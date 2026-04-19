@@ -1,7 +1,7 @@
 use clap::Parser;
 use std::fs;
-use std::path::{Path, PathBuf};
-use std::time::{SystemTime, Duration};
+use std::path::{PathBuf};
+use std::time::{SystemTime};
 
 #[derive(Parser, Debug)]
 #[command(author, version, about = "Moves old save files keeping snapshots at intervals")]
